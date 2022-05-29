@@ -6,7 +6,7 @@ The routines allow you to bring in the simulation data as a numpy array or a dic
 * **tab** for reading .tab files, which are in ASCII format
 * **lis** for reading .lis files, which are lists of particle data in raw binary format
 
-Included in [`scripts/`](https://github.com/rucskajj/athenaPy/tree/main/scripts) are some simple python scripts which demonstrate how to use the main routines.
+Included in [`scripts/`](https://github.com/rucskajj/athenaPy/tree/main/scripts) are some simple python scripts with expansive comments which demonstrate how to use the main routines.
 
 A list of the routines with documentation is available [here](https://rucskajj.github.io/athenaPy/).
 

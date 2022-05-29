@@ -14,4 +14,4 @@ A list of the routines with documentation is available [here](https://rucskajj.g
 
 The core routines in athenaPy depend only on numpy, any recent version will do. Note this is a python3 package. The sample scripts use matplotlib to produce some demonstrative plots.
 
-To download and use athenaPy, simple clone this repository and then include the cloned `athenaPy` folder in the PYTHONPATH environment variable.
+To download and use athenaPy, simply clone this repository and then include the cloned `athenaPy` folder in the PYTHONPATH environment variable.
